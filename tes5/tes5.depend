@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1759290310 source:c:\c++\tes5\main.cpp
+	<iostream>
+	"header.h"
+
+1759290548 c:\c++\tes5\header.h
+	<string>
+

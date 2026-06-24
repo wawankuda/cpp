@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1763894146 source:c:\c++\tree\tree.cpp
+	"tree.h"
+	<iostream>
+
+1763893085 c:\c++\tree\tree.h
+
+1763894015 source:c:\c++\tree\main.cpp
+	"tree.h"
+	<iostream>
+

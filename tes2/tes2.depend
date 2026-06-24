@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1759244482 source:c:\c++\tes2\main.cpp
+	<iostream>
+	"mhs.h"
+
+1759244427 c:\c++\tes2\mhs.h
+
+1759234866 source:c:\c++\tes2\mhs.cpp
+	"mhs.h"
+	<iostream>
+

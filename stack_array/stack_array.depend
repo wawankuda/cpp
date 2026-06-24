@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1761404612 source:c:\c++\stack_array\main.cpp
+	<iostream>
+	"stack.h"
+
+1761404598 c:\c++\stack_array\stack.h
+

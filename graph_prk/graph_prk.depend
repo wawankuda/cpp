@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1766387477 source:c:\c++\graph_prk\graph_prk.cpp
+	"graph_prk.h"
+	<iostream>
+
+1766382704 c:\c++\graph_prk\graph_prk.h
+	<iostream>
+
+1766387135 source:c:\c++\graph_prk\main.cpp
+	"graph_prk.h"
+	<iostream>
+

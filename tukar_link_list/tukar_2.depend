@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1760287247 source:c:\c++\tukar_2\tukar_2.cpp
+	"head.h"
+	<iostream>
+
+1760287247 c:\c++\tukar_2\head.h
+	<iostream>
+
+1760287794 source:c:\c++\tukar_2\main.cpp
+	"head.h"
+	<iostream>
+

@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1759319204 source:c:\c++\tukar_matriks\main.cpp
+	<iostream>
+	"head.h"
+
+1759318979 c:\c++\tukar_matriks\head.h
+
+1759319204 source:c:\c++\tukar_matriks\tukar.cpp
+	<iostream>
+	"head.h"
+

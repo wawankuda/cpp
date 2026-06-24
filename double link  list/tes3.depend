@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1760802543 source:c:\c++\tes3\main.cpp
+	"dll.h"
+	<iostream>
+
+1760802498 c:\c++\tes3\dll.h
+	<iostream>
+
+1760803289 source:c:\c++\tes3\dll.cpp
+	"dll.h"
+	<iostream>
+

@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1766337466 source:c:\c++\graph\main.cpp
+	"graph.h"
+	<iostream>
+
+1766337272 c:\c++\graph\graph.h
+	<iostream>
+

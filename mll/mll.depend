@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765105121 source:c:\c++\mll\mll.cpp
+	"mll.h"
+	<iostream>
+
+1765104076 c:\c++\mll\mll.h
+	<iostream>
+
+1765105588 source:c:\c++\mll\main.cpp
+	"mll.h"
+	<iostream>
+
